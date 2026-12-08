@@ -14,10 +14,6 @@
 
 <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,maven" />
 
-### Otros lenguajes & Fundamentos
-
-<img src="https://skillicons.dev/icons?i=vue,lua,mysql,py,cpp,js" />
-
 ### DevOps, Entorno & Tools
 
 <img src="https://skillicons.dev/icons?i=docker,linux,arch,bash,git,github,idea" />
